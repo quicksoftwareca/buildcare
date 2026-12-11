@@ -1,0 +1,1 @@
+Upload photos into the appropriate service folder. The website automatically reads the public GitHub directory listing when available. Use descriptive filenames. sample.jpg files are illustrative brochure images. Ongoing Project is reserved for actual ongoing work. For best quality upload original high-resolution photos, not screenshots.
